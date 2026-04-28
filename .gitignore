@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment files (สำคัญมาก! ห้ามขึ้น Git)
+.env
+.env.local
+
+# Next.js build output
+.next/
+out/
+
+# Logs
+*.log
